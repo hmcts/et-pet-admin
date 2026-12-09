@@ -12,6 +12,10 @@ module Admin
       %w[id id_value is_admin name permission_names]
     end
 
+    def self.ransackable_associations(auth_object = nil)
+      []
+    end
+
     private
 
     def cache_permissions
